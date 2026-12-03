@@ -1,6 +1,6 @@
 # Portfolio2
 
-Personal portfolio for Kavya Animi, built as a lightweight static site with vanilla HTML, CSS, and JavaScript.
+Personal portfolio  built as a lightweight static site with vanilla HTML, CSS, and JavaScript.
 
 ## Setup
 
