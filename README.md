@@ -6,8 +6,8 @@ Personal portfolio for Kavya Animi, built as a lightweight static site with vani
 
 Requirements:
 
-- Python 3
-- A modern browser with WebGL support for the Three.js intro loader
+- Python 3 (for local preview)
+- A modern browser
 
 Start the local server from the project root:
 
@@ -17,15 +17,18 @@ python3 -m http.server 8000
 
 Open [http://localhost:8000/index.html](http://localhost:8000/index.html).
 
-Three.js is stored locally at `vendor/three.module.js`, so the intro does not depend on a CDN. A 2D fallback keeps the loader functional when WebGL is unavailable.
+The portfolio is a static site and does not require a build step, package installation, or WebGL.
 
 ## Project Files
 
-- `index.html` - portfolio layout, styles, interactions, and loader.
+- `index.html` - portfolio layout, styles, and interactions.
 - `images/` - profile and project imagery.
 - `fonts/` - locally hosted font files.
-- `vendor/three.module.js` - local Three.js runtime for the 3D loader.
 
 ## Development
 
 Edit `index.html` directly, then refresh the local server. The site has no build step or package installation requirement.
+
+## Deployment
+
+The site is published with GitHub Pages from the `main` branch at the repository root.
